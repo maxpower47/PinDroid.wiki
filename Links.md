@@ -1,0 +1,7 @@
+* [Thread on XDA](http://forum.xda-developers.com/showthread.php?t=882172)
+* [Pinboard Resources](http://pinboard.in/resources/)
+* [Donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EUS2Z3WVWK6ZU)
+* [Twitter](http://twitter.com/PinDroid)
+* [CrowdIn (Translation)](http://crowdin.net/project/pindroid)
+* [Standalone Read Later Share App](https://github.com/maxpower47/PinDroidReadLater)
+* [F-Droid Builds](http://f-droid.org/repository/browse/?fdfilter=pinboard&fdid=com.pindroid)
