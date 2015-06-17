@@ -257,3 +257,9 @@
     * Widget and live folders work.
     * Contact syncing, network, popular, and hotlist bookmarks are disabled, due to api constraints.
     * Bookmark and tag searching works.
+
+# Read Later App Changelog #
+
+  * 1.0.1 - Fixed browser hang after sharing.
+
+  * 1.0.0 - Initial build of standalone read later share app.  Only needed for HTC Sense 4+ (JB) devices for use with stock apps, due to a bug.
