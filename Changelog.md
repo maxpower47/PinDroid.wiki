@@ -2,6 +2,7 @@
   * 3.2.0 - Pull to refresh, undo delete, sharing improvements
     * Added pull to refresh functionality on bookmark list views.
     * Added option to undo a bookmark delete using the material snackbar pattern (like Gmail).
+    * Added swipe to delete and mark as read/unread to bookmark list.
     * Several improvements when sharing links to PinDroid:
       * Added a different icon for the Pinboard - Read Later share target to make them more visually distinct.
       * After saving or canceling a bookmark you are now returned to the app you shared from, rather than the PinDroid main screen.
