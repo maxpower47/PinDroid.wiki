@@ -7,6 +7,7 @@
       * Added a different icon for the Pinboard - Read Later share target to make them more visually distinct.
       * After saving or canceling a bookmark you are now returned to the app you shared from, rather than the PinDroid main screen.
       * You will now be asked which account you want to use when you share a link if you have multiple accounts.
+    * Added version number to settings.
 
   * 3.1.0 - Customize tag list
     * Can now customize which tags show in the drawer in settings.
