@@ -9,6 +9,9 @@
       * You will now be asked which account you want to use when you share a link if you have multiple accounts.
     * Added version number to settings.
 
+  * 3.1.1 - Fix share to read later on marshmallow
+    * Share to read later will no longer prompt for an account if you only have one on marshmallow.
+
   * 3.1.0 - Customize tag list
     * Can now customize which tags show in the drawer in settings.
     * Other bug fixes and tweaks.
