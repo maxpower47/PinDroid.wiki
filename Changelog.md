@@ -1,5 +1,5 @@
 # Changelog #
-  * Coming soon - 3.2.0 - Pull to refresh, undo delete, sharing improvements
+  * Coming soon - 3.3.0 - Pull to refresh, undo delete, sharing improvements
     * Added pull to refresh functionality on bookmark list views.
     * Added option to undo a bookmark delete using the material snackbar pattern (like Gmail).
     * Added swipe to delete and mark as read/unread to bookmark list.
@@ -8,6 +8,9 @@
       * After saving or canceling a bookmark you are now returned to the app you shared from, rather than the PinDroid main screen.
       * You will now be asked which account you want to use when you share a link if you have multiple accounts.
     * Added version number to settings.
+
+  * 3.2.0 - Untagged bookmarks filter
+    * Add filter for untagged bookmarks (thanks to https://github.com/karlicoss)
 
   * 3.1.1 - Fix share to read later on marshmallow
     * Share to read later will no longer prompt for an account if you only have one on marshmallow.
