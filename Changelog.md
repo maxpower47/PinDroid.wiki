@@ -1,5 +1,5 @@
 # Changelog #
-  * Coming soon - 3.3.0 - Pull to refresh, undo delete, sharing improvements
+  * Coming soon - 4.0.0 - Pull to refresh, undo delete, sharing improvements
     * Added pull to refresh functionality on bookmark list views.
     * Added option to undo a bookmark delete using the material snackbar pattern (like Gmail).
     * Added swipe to delete and mark as read/unread to bookmark list.
