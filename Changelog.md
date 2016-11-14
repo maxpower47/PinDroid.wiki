@@ -9,6 +9,12 @@
       * You will now be asked which account you want to use when you share a link if you have multiple accounts.
     * Added version number to settings.
 
+  * 3.3.0 - Pull to refresh, total bookmarks, new icon
+    * Add pull to refresh (finally!) - thanks karlicoss
+    * Show total number of bookmarks - thanks mrleolink
+    * New icon, with distinct version for read later share target
+    * Bugfixes, performance improvements, translations - thanks marco
+
   * 3.2.0 - Untagged bookmarks filter
     * Add filter for untagged bookmarks (thanks to https://github.com/karlicoss)
 
