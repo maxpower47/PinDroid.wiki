@@ -9,6 +9,8 @@
       * You will now be asked which account you want to use when you share a link if you have multiple accounts.
     * Added version number to settings.
 
+  * 3.3.1 - Fix crash on pre-lollipop devices
+
   * 3.3.0 - Pull to refresh, total bookmarks, new icon
     * Add pull to refresh (finally!) - thanks karlicoss
     * Show total number of bookmarks - thanks mrleolink
