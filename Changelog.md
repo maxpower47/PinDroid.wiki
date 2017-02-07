@@ -9,6 +9,8 @@
       * You will now be asked which account you want to use when you share a link if you have multiple accounts.
     * Added version number to settings.
 
+  * 3.3.2 - Add privacy policy link
+
   * 3.3.1 - Fix crash on pre-lollipop devices
 
   * 3.3.0 - Pull to refresh, total bookmarks, new icon
